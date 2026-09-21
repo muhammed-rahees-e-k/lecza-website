@@ -80,7 +80,7 @@ export default function LeczaLandingPage() {
               <h1 id="hero-title" className="hero-title-new" data-aos="fade-up" data-aos-delay="100">Surfaces that<br />hold a sense<br /><em>of place.</em></h1>
               <p className="hero-intro-new" data-aos="fade-up" data-aos-delay="200">Curated tiles and natural stones for spaces<br />where material, light and lasting<br />performance meet.</p>
               <div className="hero-actions-new" data-aos="fade-up" data-aos-delay="300">
-                <Link to="/gallery" className="btn-primary-new">Explore Collection <span>↗</span></Link>
+                <Link to="/products" className="btn-primary-new">Explore Products <span>↗</span></Link>
               </div>
             </div>
           </div>

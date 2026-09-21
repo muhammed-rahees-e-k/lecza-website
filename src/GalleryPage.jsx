@@ -130,33 +130,6 @@ export default function GalleryPage() {
           </p>
         </div>
 
-        <div className="filter-tabs-wrapper" data-aos="fade-up" data-aos-delay="100">
-          <button
-            className="tab-scroll-btn prev-btn"
-            onClick={() => scrollTabs('left')}
-            aria-label="Previous categories"
-          >
-            ‹
-          </button>
-          <div className="gallery-filter-tabs" ref={tabsRef}>
-            {categories.map(cat => (
-              <button
-                key={cat}
-                className={`filter-tab ${activeTab === cat ? 'active' : ''}`}
-                onClick={() => handleTabClick(cat)}
-              >
-                {cat}
-              </button>
-            ))}
-          </div>
-          <button
-            className="tab-scroll-btn next-btn"
-            onClick={() => scrollTabs('right')}
-            aria-label="Next categories"
-          >
-            ›
-          </button>
-        </div>
 
         <div className="detailed-gallery-grid">
           {filteredItems.map((item) => (
