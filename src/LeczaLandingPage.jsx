@@ -192,7 +192,7 @@ export default function LeczaLandingPage() {
               </div>
               <div className="about-catalogue-actions" data-aos="fade-up" data-aos-delay="100" data-aos-anchor=".about-new-features">
                 <a
-                  href="/catalogue/LECZA Catalogue 2026 (Compressed File).pdf"
+                  href="/catalogue/LECZA CATALOGUE 2026.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="catalogue-btn catalogue-btn-view"
@@ -204,8 +204,8 @@ export default function LeczaLandingPage() {
                   <span>View Catalogue</span>
                 </a>
                 <a
-                  href="/catalogue/LECZA Catalogue 2026 (Compressed File).pdf"
-                  download="LECZA Catalogue 2026.pdf"
+                  href="/catalogue/LECZA CATALOGUE 2026.pdf"
+                  download="LECZA CATALOGUE 2026.pdf"
                   className="catalogue-btn catalogue-btn-download"
                 >
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
